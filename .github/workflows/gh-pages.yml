@@ -29,19 +29,19 @@ jobs:
       - uses: jdx/mise-action@v4
 
       - name: Install javascript dependencies
-        run: bun install
+        run: mise node-install
 
       - name: Format check
-        run: bun run format:check
+        run: mise format:check
 
       - name: Lint
-        run: bun run lint
+        run: mise lint
 
       - name: Type check
-        run: bun run check
+        run: mise check
 
       - name: Build
-        run: bun run build
+        run: mise build
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

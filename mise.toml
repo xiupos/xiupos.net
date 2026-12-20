@@ -3,6 +3,7 @@ bun = "latest"
 uv = "latest"
 
 [tasks]
+node-install = "bun install"
 build = "bun run build"
 dev = "bun run dev"
 preview = "bun run preview"
