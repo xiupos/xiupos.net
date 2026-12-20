@@ -25,6 +25,11 @@ export const SOCIAL_LINKS = [
     icon: "simple-icons:github",
   },
   {
+    name: "Matrix",
+    link: "https://matrix.to/#/@xiupos:xiupos.net",
+    icon: "simple-icons:matrix",
+  },
+  {
     name: "ActivityPub",
     link: "https://mk.xiupos.net/@xiupos",
     icon: "simple-icons:misskey",
