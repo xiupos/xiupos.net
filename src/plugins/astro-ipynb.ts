@@ -88,7 +88,7 @@ const ipynb = (config: AstroIpynbConfig): AstroIntegration => ({
               ? {
                   text: "ipynb",
                   href:
-                    "https://github.com/xiupos/xiupos/blob/main/src/content/" +
+                    "https://github.com/xiupos/xiupos.net/blob/main/src/content/" +
                     path.relative(contentDir, ipynbPath),
                 }
               : [],
