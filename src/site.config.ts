@@ -34,4 +34,9 @@ export const SOCIAL_LINKS = [
     link: "https://mk.xiupos.net/@xiupos",
     icon: "simple-icons:misskey",
   },
+  {
+    name: "Bluesky",
+    link: "https://bsky.app/profile/xiupos.net",
+    icon: "simple-icons:bluesky",
+  },
 ];

@@ -14,7 +14,7 @@ const { links } = Astro.props;
 
 <div class="social">
   {links.map((link) => (
-    <a href={link.link} aria-label={link.name}>
+    <a href={link.link} aria-label={link.name} rel="me">
       <Icon name={link.icon} desc={link.name} />
     </a>
   ))}
